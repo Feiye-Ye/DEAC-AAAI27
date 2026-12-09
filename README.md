@@ -1,2 +1,6 @@
 # DEAC-AAAI27
-Official repository for DEAC, an error-aware collaborative inference framework for edge LLMs
+
+Official repository for the AAAI-27 paper
+**Stand Alone, Improve Together: Distributed Error-Aware Collaborative Inference for Edge Large Language Models**.
+
+Code coming soon.
